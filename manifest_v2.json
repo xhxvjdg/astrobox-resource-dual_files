@@ -27,9 +27,9 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "0.8.1",
-      "file_name": "downloads/dual_files-0.8.1.canopus",
-      "versionCode": 18,
+      "version": "0.13.0",
+      "file_name": "downloads/dual_files-0.13.0.canopus",
+      "versionCode": 23,
       "canopus": {
         "abi": 2,
         "targets": [
