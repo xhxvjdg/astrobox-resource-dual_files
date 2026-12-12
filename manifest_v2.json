@@ -18,7 +18,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "爱发电",
+      "url": "https://ifdian.net/item/ddac7d76f5fc11f19ab452540083324c",
+      "icon": "download"
+    }
+  ],
   "downloads": {
     "xmb10p": {
       "version": "0.8.1",
@@ -32,5 +38,7 @@
       }
     }
   },
-  "ext": {}
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
 }
