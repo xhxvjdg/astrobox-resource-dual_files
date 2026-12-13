@@ -27,9 +27,9 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "0.29.2",
-      "file_name": "downloads/dual_files-0.29.2-10pro.canopus",
-      "versionCode": 42,
+      "version": "0.31.0",
+      "file_name": "downloads/dual_files-0.31.0-10pro.canopus",
+      "versionCode": 45,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -38,9 +38,9 @@
       }
     },
     "xmb9p": {
-      "version": "0.29.2",
-      "file_name": "downloads/dual_files-0.29.2-9pro.canopus",
-      "versionCode": 42,
+      "version": "0.31.0",
+      "file_name": "downloads/dual_files-0.31.0-9pro.canopus",
+      "versionCode": 45,
       "canopus": {
         "abi": 2,
         "targets": [
