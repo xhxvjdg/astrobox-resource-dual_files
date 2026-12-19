@@ -38,9 +38,9 @@
       }
     },
     "xmb9p": {
-      "version": "0.41.2",
-      "file_name": "downloads/dual_files-0.41.2-9pro.canopus",
-      "versionCode": 57,
+      "version": "0.41.3",
+      "file_name": "downloads/dual_files-0.41.3-9pro.canopus",
+      "versionCode": 58,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -50,6 +50,11 @@
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "0.41.3",
+      "strategy": "prompt",
+      "reason": "修复9p图标问题"
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
