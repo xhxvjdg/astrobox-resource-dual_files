@@ -50,11 +50,6 @@
     }
   },
   "ext": {
-    "forceUpdate": {
-      "version": "0.42.0",
-      "strategy": "prompt",
-      "reason": "更新双列视图"
-    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
